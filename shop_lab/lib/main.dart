@@ -50,7 +50,7 @@ const products = [
   Product('Laptop', 600, Icons.laptop_outlined),
   Product('Camera', 300, Icons.camera_alt_outlined),
   Product('Coffee Mug', 15, Icons.coffee_outlined),
-];
+];r
 
 String money(double v) => 'PKR ${v.toStringAsFixed(2)}';
 
